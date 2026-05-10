@@ -1,2 +1,1 @@
-# Jenkins
-Setup jenkins on aws cloud
+# terraform-jenkins
